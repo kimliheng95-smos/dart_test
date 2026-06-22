@@ -10,6 +10,10 @@ void main(){
     i=i+2;
   }
   print("==============Do while Loop==========");
+  print("==============Do while Loop==========");
+  print("==============Do while Loop==========");
+  print("==============Do while Loop==========");
+  print("==============Do while Loop==========");
   i = 10;
   do{
     print(i);

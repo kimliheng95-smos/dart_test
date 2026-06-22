@@ -73,6 +73,11 @@ void Recommandation(String text){
       print("1TB - 2TB");
       print("MODEL: ASUS, ROG, TUF, MSI, DELL....");
       print("PRICE: \$800 and up");
+      print("PRICE: \$800 and up");
+      print("PRICE: \$800 and up");
+      print("PRICE: \$800 and up");
+      print("PRICE: \$800 and up");
+      print("PRICE: \$800 and up");
     }
     case"gaming":{
       print("RAM: 8GB-16GB or higher");
