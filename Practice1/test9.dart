@@ -12,4 +12,6 @@ void main(){
     sum = i+sum;
   }
   stdout.write(" = $sum");
+  stdout.write(" = $sum");
+  stdout.write(" = $sum");
 }

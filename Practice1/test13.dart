@@ -25,7 +25,7 @@ void greeting1(String name){
 }
 void greeting2(int age){
   if(age<18){
-    print("Too young!!");
+    print("Boromey!!");
   }
   else{
     print("Old Enough to have relationship!!");
